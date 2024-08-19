@@ -79,7 +79,7 @@ MIR, MORL, Skylab
 Spacelab, Skylab Wet, VFB
 
 ## Tier 10
-S-II Wet, ISS
+S-II Wet, ISS, Mars Nuclear Expedition
 
 ## Tier 11
 Gravity Rings
