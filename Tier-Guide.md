@@ -63,3 +63,23 @@ Basic low atmospheric sounding rockets.
 * Starship.
 * New Glenn.
 * Vulcan.
+
+----
+
+## Tier 6
+Mini labs, MOL, Salyut
+
+## Tier 7
+GMSS | MOL+
+
+## Tier 8
+MIR, MORL, Skylab
+
+## Tier 9
+Spacelab, Skylab Wet, VFB
+
+## Tier 10
+S-II Wet, ISS
+
+## Tier 11
+Gravity Rings
